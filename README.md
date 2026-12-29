@@ -6,7 +6,7 @@ This fork focuses on building, testing and running Theme Park World on Android d
 
 ## Screenshots
 
-![Theme Park World running on Android](screenshots/android-gameplay.png)
+![Theme Park World running on Android](docs/screenshots/android-gameplay.png)
 
 ## Features
 
